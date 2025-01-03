@@ -1,4 +1,4 @@
-## Steps to prepare a new release
+## Pre-Release steps
 
 1. Prepare Release page
 1. Check current versions of dependencies and update (libzint, libfmt, pybind11, googletest, android)
